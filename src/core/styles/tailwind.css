@@ -1,0 +1,87 @@
+/* Импорт Tailwind CSS */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* daisyUI автоматически добавляет свои стили через плагин */
+/* Дополнительные кастомные стили поверх daisyUI */
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply font-roboto text-base-content antialiased;
+  }
+
+  /* Улучшение touch-targets на мобилках (сочетается с daisyUI) */
+  button,
+  a,
+  [role="button"] {
+    @apply min-h-[44px] min-w-[44px];
+  }
+}
+
+@layer components {
+  /* Кастомные контейнеры поверх daisyUI */
+  .container-custom {
+    @apply container mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  /* Стили для секций */
+  .section-title {
+    @apply text-3xl md:text-4xl font-bold text-primary mb-4 font-montserrat;
+  }
+
+  .section-subtitle {
+    @apply text-base-content/60 max-w-2xl mx-auto;
+  }
+
+  /* Кастомные анимации для daisyUI компонентов */
+  .btn-custom-animate {
+    @apply transition-all duration-300 transform hover:scale-105;
+  }
+
+  /* Стили для карточек с использованием daisyUI тем */
+  .card-hover {
+    @apply transition-all duration-300 hover:shadow-xl hover:-translate-y-1;
+  }
+}
+
+@layer utilities {
+  /* Кастомный скроллбар */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-base-200;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-primary rounded-full;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-primary-focus;
+  }
+
+  /* Анимационные утилиты */
+  .animate-delay-100 {
+    animation-delay: 0.1s;
+  }
+  .animate-delay-200 {
+    animation-delay: 0.2s;
+  }
+  .animate-delay-300 {
+    animation-delay: 0.3s;
+  }
+  .animate-delay-400 {
+    animation-delay: 0.4s;
+  }
+  .animate-delay-500 {
+    animation-delay: 0.5s;
+  }
+}
