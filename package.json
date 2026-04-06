@@ -1,5 +1,5 @@
 {
-  "name": "ulu",
+  "name": "geosmeta_s",
   "module": "index.ts",
   "type": "module",
   "private": true,
@@ -9,13 +9,16 @@
     "@typescript-eslint/eslint-plugin": "^8.58.0",
     "@typescript-eslint/parser": "^8.58.0",
     "@vitejs/plugin-vue": "^6.0.5",
+    "autoprefixer": "^10.4.27",
+    "postcss": "^8.5.8",
+    "tailwindcss": "^4.2.2",
+    "terser": "^5.46.1",
     "vite": "^8.0.3"
   },
   "scripts": {
     "dev": "vite --host",
     "build": "vue-tsc && vite build",
     "preview": "vite preview",
-    "prepare": "husky",
     "lint": "eslint . --ext .vue,.js,.ts --fix",
     "format": "prettier --write src/",
     "sync": "bash sync.sh",

@@ -97,6 +97,6 @@ const sizeClasses = {
   justify-self: center;
   text-align: center;
   text-decoration: none;
-  width: 25%;
+  width: 75%;
 }
 </style>

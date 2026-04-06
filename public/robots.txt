@@ -1,0 +1,126 @@
+# robots.txt для https://geosmeta77.ru
+# Оптимизировано для поисковых систем
+# Дата генерации: 2026-04-04
+
+# User-agent: * - правила для всех поисковых роботов
+User-agent: *
+
+# Разрешаем индексацию всего сайта
+Allow: /
+
+# Запрещаем доступ к тестовым папкам и служебным директориям
+Disallow: /test/
+Disallow: /tests/
+Disallow: /__tests__/
+Disallow: /tmp/
+Disallow: /temp/
+Disallow: /backup/
+Disallow: /admin-panel/
+Disallow: /api-docs/
+Disallow: /storybook/
+Disallow: /node_modules/
+Disallow: /dist/
+
+# Запрещаем доступ к системным файлам
+Disallow: /*.env$
+Disallow: /*.log$
+Disallow: /*.tmp$
+Disallow: /*.bak$
+Disallow: /*.swp$
+Disallow: /*.swo$
+
+# Запрещаем доступ к конфигурационным файлам
+Disallow: /*.config.js$
+Disallow: /*.config.ts$
+Disallow: /vite.config.*$
+Disallow: /tailwind.config.*$
+
+# Запрещаем доступ к директориям с исходным кодом
+Disallow: /src/
+Disallow: /scripts/
+
+# Запрещаем дублирующиеся страницы
+Disallow: /*?*
+Disallow: /*&*
+
+# Указываем путь к карте сайта
+Sitemap: https://geosmeta77.ru/sitemap.xml
+
+# Специфические настройки для Googlebot
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 1
+
+# Специфические настройки для Yandex
+User-agent: Yandex
+Allow: /
+Crawl-delay: 2
+
+# Специфические настройки для Bing
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+# Специфические настройки для Mail.ru
+User-agent: Mail.Ru
+Allow: /
+Crawl-delay: 2
+
+# Запрещаем индексацию старых версий страниц
+User-agent: *
+Disallow: /old/
+Disallow: /archive/
+Disallow: /deprecated/
+
+# Запрещаем индексацию служебных параметров
+Disallow: /*?utm_source=
+Disallow: /*?utm_medium=
+Disallow: /*?utm_campaign=
+Disallow: /*?utm_term=
+Disallow: /*?utm_content=
+Disallow: /*?ref=
+Disallow: /*?source=
+Disallow: /*?fbclid=
+
+# Запрещаем индексацию PDF файлов (кроме главного прайса)
+Disallow: /*.pdf$
+Allow: /price_2026_04_01.pdf$
+
+# Запрещаем индексацию изображений в тестовых папках
+Disallow: /test/*.jpg$
+Disallow: /test/*.png$
+Disallow: /test/*.svg$
+
+# Указываем хост для Yandex
+Host: https://geosmeta77.ru
+
+# Clean-param параметры для Google
+Clean-param: utm_source&utm_medium&utm_campaign&utm_term&utm_content
+
+# Запрещаем индексацию пустых страниц и страниц с ошибками
+Disallow: /404
+Disallow: /500
+Disallow: /error
+
+# Разрешаем индексацию основных разделов
+Allow: /$                                 # Главная страница
+Allow: /#calculator$                      # Калькулятор
+Allow: /#promo$                           # Акции
+Allow: /#contacts$                        # Контакты
+
+# Оптимизация для мобильных роботов
+User-agent: Googlebot-Mobile
+Allow: /
+
+User-agent: YandexMobileBot
+Allow: /
+
+# Запрещаем индексацию административных разделов
+Disallow: /admin/
+Disallow: /manager/
+Disallow: /dashboard/
+Disallow: /control-panel/
+
+# SEO-оптимизация: запрещаем индексацию дублей с www
+User-agent: *
+Disallow: /*?*&*
